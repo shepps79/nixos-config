@@ -7,15 +7,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1795669741,
-        "narHash": "sha256-/xanMgWnB1fzdK0Ku4llZOWmSznAjZF9crKUipugXYc=",
+        "lastModified": 1794959893,
+        "narHash": "sha256-+/0vihQNa4X543yFPmi9AIiKWVAcxc3LvEw1QTx8ejo=",
         "owner": "microsoft",
         "repo": "aspire",
-        "rev": "d390bb0f5b6ef991e94f48222e9220b599324cb7",
+        "rev": "2d325b13709752ba6d9a943635c5e2940a2530c0",
         "type": "github"
       },
       "original": {
         "owner": "microsoft",
+        "ref": "v17.0.0",
         "repo": "aspire",
         "type": "github"
       }

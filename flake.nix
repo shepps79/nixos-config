@@ -12,7 +12,8 @@
     herdr.url = "github:herdrdev/herdr";
     herdr.inputs.nixpkgs.follows = "nixpkgs-unstable";
     herdr.inputs.rust-overlay.follows = "rust-overlay";
-    aspire.url = "github:microsoft/aspire";
+    # Pinned to a release tag; bin/update bumps it.
+    aspire.url = "github:microsoft/aspire/v17.0.0";
     aspire.inputs.nixpkgs.follows = "nixpkgs";
     nvm.url = "github:nvm-sh/nvm";
     nvm.flake = false;

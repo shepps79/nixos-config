@@ -6,7 +6,7 @@
         binutils
         bun
         devcontainer
-        dotnet-sdk_10
+        dotnet-sdk_11
         gcc
         gnumake
         maven

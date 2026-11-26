@@ -13,7 +13,7 @@ Dendritic pattern: every `.nix` file under `modules/` is a flake-parts module, l
 - `modules/hosts/<name>/` — `default.nix` defines `nixosConfigurations.<name>` (must match the hostname); `configuration.nix` defines `<name>Configuration`, which imports `base` plus the opt-in modules the host wants. `salt` also has `hardware.nix` (`saltHardware`), the generated hardware config wrapped as a module; `pepper` gets filesystems and networking from the nixos-wsl module instead.
 - Reference other modules as `self.nixosModules.<name>` (take `{ self, ... }` at the top of the file).
 - import-tree skips any path with a component starting with `_`. Every other `.nix` file must be a flake-parts module, so never drop a plain NixOS module into `modules/` unwrapped.
-- A feature that needs a flake input takes `{ inputs, ... }` at the top of its file, outside the NixOS module (see `rust.nix`, `omp.nix`).
+- A feature that needs a flake input takes `{ inputs, ... }` at the top of its file, outside the NixOS module (see `rust.nix`, `aspire.nix`).
 
 ## Dotfiles
 

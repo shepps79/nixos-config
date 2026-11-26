@@ -12,6 +12,8 @@
     herdr.url = "github:herdrdev/herdr";
     herdr.inputs.nixpkgs.follows = "nixpkgs-unstable";
     herdr.inputs.rust-overlay.follows = "rust-overlay";
+    aspire.url = "github:microsoft/aspire";
+    aspire.inputs.nixpkgs.follows = "nixpkgs";
     nvm.url = "github:nvm-sh/nvm";
     nvm.flake = false;
     # Pinned to a release tag; bin/update bumps it. Tracking master rebuilt omp from source on every update.

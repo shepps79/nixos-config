@@ -1,5 +1,25 @@
 {
   "nodes": {
+    "aspire": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795669741,
+        "narHash": "sha256-/xanMgWnB1fzdK0Ku4llZOWmSznAjZF9crKUipugXYc=",
+        "owner": "microsoft",
+        "repo": "aspire",
+        "rev": "d390bb0f5b6ef991e94f48222e9220b599324cb7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "microsoft",
+        "repo": "aspire",
+        "type": "github"
+      }
+    },
     "bun2nix": {
       "inputs": {
         "flake-parts": "flake-parts_2",
@@ -331,6 +351,7 @@
     },
     "root": {
       "inputs": {
+        "aspire": "aspire",
         "flake-parts": "flake-parts",
         "herdr": "herdr",
         "import-tree": "import-tree",

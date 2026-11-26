@@ -5,6 +5,8 @@
   flake.nixosModules.base =
     { pkgs, ... }:
     {
-      environment.systemPackages = [ inputs.aspire.packages.${pkgs.stdenv.hostPlatform.system}.aspire-cli ];
+      environment.systemPackages = [
+        inputs.aspire.packages.${pkgs.stdenv.hostPlatform.system}.aspire-cli
+      ];
     };
 }

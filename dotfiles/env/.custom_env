@@ -5,6 +5,11 @@ export POSTHOG_API_KEY=off
 export CODEGRAPH_TELEMETRY=0
 export PI_RULES_MAX_TOKENS=44000
 
+# Let .NET app executables (including Aspire resources) find the NixOS runtime.
+if [ -x /run/current-system/sw/share/dotnet/dotnet ]; then
+  export DOTNET_ROOT=/run/current-system/sw/share/dotnet
+fi
+
 # Machine-local values
 [ -f "$HOME/.custom_env.local" ] && . "$HOME/.custom_env.local"
 

@@ -18,6 +18,24 @@
         wayland
         vulkan-loader
         libGL
+
+        # Downloaded Chromium (Playwright, Puppeteer) for headless browser use.
+        glib
+        nss
+        nspr
+        at-spi2-core
+        cups
+        dbus
+        libdrm
+        expat
+        libgbm
+        pango
+        cairo
+        alsa-lib
+        libxcomposite
+        libxdamage
+        libxext
+        libxfixes
       ];
     };
 }

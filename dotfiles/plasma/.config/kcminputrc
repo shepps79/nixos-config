@@ -1,0 +1,11 @@
+[Keyboard]
+NumLock=0
+
+[Libinput][1118][1970][Microsoft Microsoft® 2.4GHz Transceiver v8.0 Mouse]
+PointerAcceleration=0.200
+
+[Libinput][1160][4150][VEN_0488:00 0488:1036 Mouse]
+PointerAcceleration=-0.200
+
+[Libinput][1160][4150][VEN_0488:00 0488:1036 Touchpad]
+TapToClick=false

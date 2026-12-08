@@ -22,6 +22,7 @@ pin_latest_tag() { # <input> <owner/repo>
 }
 pin_latest_tag omp can1357/oh-my-pi
 pin_latest_tag aspire microsoft/aspire
+pin_latest_tag llama-cpp ggml-org/llama.cpp
 
 nix flake update
 # Commit only the flake files so the bump stays separate from whatever rebuild stages.

@@ -19,6 +19,9 @@
     nvm.flake = false;
     # Pinned to a release tag; bin/update bumps it. Tracking master rebuilt omp from source on every update.
     omp.url = "github:can1357/oh-my-pi/v19.2.1";
+    # Pinned to a release tag; bin/update bumps it. nixpkgs lags upstream on new model support.
+    llama-cpp.url = "github:ggml-org/llama.cpp/v1.1.1";
+    llama-cpp.inputs.nixpkgs.follows = "nixpkgs-unstable";
     rust-overlay.url = "github:oxalica/rust-overlay";
     rust-overlay.inputs.nixpkgs.follows = "nixpkgs";
   };

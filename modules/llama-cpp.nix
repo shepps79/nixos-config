@@ -1,21 +1,12 @@
 # llama.cpp CLI and server (llama-cli, llama-server, ...), built with CUDA.
 # Separate from LM Studio, which downloads its own llama.cpp runtime.
+# From upstream's flake, not nixpkgs: new models (e.g. Qwen4) need releases nixpkgs hasn't packaged yet.
 { inputs, ... }:
 
 {
   flake.nixosModules.llamaCpp =
     { pkgs, ... }:
     {
-      environment.systemPackages = [
-        # Stable lags upstream and misses new model architectures (e.g. Qwen4's qwen4exp).
-        # Imported rather than legacyPackages so it inherits allowUnfree (CUDA).
-        (
-          (import inputs.nixpkgs-unstable {
-            inherit (pkgs.stdenv.hostPlatform) system;
-            inherit (pkgs) config;
-          }).llama-cpp.override
-            { cudaSupport = true; }
-        )
-      ];
+      environment.systemPackages = [ inputs.llama-cpp.packages.${pkgs.stdenv.hostPlatform.system}.cuda ];
     };
 }

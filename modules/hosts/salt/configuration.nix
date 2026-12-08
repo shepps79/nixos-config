@@ -43,6 +43,7 @@
         nvidia
         lmstudio
         llamaCpp
+        unslothStudio
         ollama
         fingerprint
         faceUnlock

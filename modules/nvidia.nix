@@ -31,5 +31,8 @@
       };
 
       environment.systemPackages = [ pkgs.nvtopPackages.nvidia ];
+
+      # btop's GPU box needs libnvidia-ml from /run/opengl-driver/lib on its runpath.
+      nixpkgs.overlays = [ (_: prev: { btop = prev.btop.override { cudaSupport = true; }; }) ];
     };
 }

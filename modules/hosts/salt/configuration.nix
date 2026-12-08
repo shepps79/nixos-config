@@ -42,6 +42,7 @@
         zram
         nvidia
         lmstudio
+        llamaCpp
         ollama
         fingerprint
         faceUnlock

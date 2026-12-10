@@ -15,6 +15,7 @@
         onepassword
         bingWallpaper
         obsidian
+        orca
         libreoffice
         zoom
         slack

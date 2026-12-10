@@ -2,10 +2,18 @@
 # Port, interfaces and LAN live here only; the `second-screen` command and the firewall share them.
 {
   flake.nixosModules.plasma =
-    { config, lib, pkgs, ... }:
+    {
+      config,
+      lib,
+      pkgs,
+      ...
+    }:
     let
       port = "3390";
-      interfaces = [ "enp0s31f6" "wlp0s20f3" ];
+      interfaces = [
+        "enp0s31f6"
+        "wlp0s20f3"
+      ];
       subnet = "192.168.0.0/24";
     in
     {

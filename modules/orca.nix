@@ -10,8 +10,8 @@
       pname = "orca-ide";
       # The file input carries no version, so take it from the locked release URL.
       version = builtins.head (
-        builtins.match ".*/download/v([^/]+)/.*"
-          (builtins.fromJSON (builtins.readFile ../flake.lock)).nodes.orca.locked.url
+        builtins.match ".*/download/v([^/]+)/.*" (builtins.fromJSON (builtins.readFile ../flake.lock))
+        .nodes.orca.locked.url
       );
       src = inputs.orca;
       contents = pkgs.appimageTools.extractType2 { inherit pname version src; };

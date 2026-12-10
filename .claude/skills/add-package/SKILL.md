@@ -20,7 +20,7 @@ Add `<name>` (the argument) following the layout in `AGENTS.md`, then commit. Wo
    - CLI tools and services useful on both hosts → `base`.
    - GUI apps, or anything needing hardware, a desktop or Windows-incompatible behaviour → its own named module (camelCase of the name), added to the `imports` in `modules/hosts/salt/configuration.nix`. pepper is WSL, so don't add GUI apps there.
 5. **Write `modules/<name>.nix`**: a one-line `#` comment saying what it is, then the module. Copy the shape of `modules/lazysql.nix` (base) or `modules/codex.nix` (named). Take the package from `pkgs`; `allowUnfree` is already on in `base`.
-6. **Check it evaluates**: `git add` the new file (flakes only see tracked files), then
+6. **Format and check it evaluates**: run `nix fmt` so the commit is already formatted (otherwise `bin/rebuild` reformats it into the generation commit). `git add` the new file (flakes only see tracked files), then
    `nix eval .#nixosConfigurations.<host>.config.environment.systemPackages --apply 'ps: builtins.any (p: (p.pname or p.name) == "<pname>") ps'`
    (or eval the option you set) for each host that should get it. It must print `true`.
 7. **Commit** with the `commit` skill: `feat(<name>): add <name> <short what-it-is> to <base|salt>`. Don't run `bin/rebuild`; tell the user to.

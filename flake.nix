@@ -13,12 +13,12 @@
     herdr.inputs.nixpkgs.follows = "nixpkgs-unstable";
     herdr.inputs.rust-overlay.follows = "rust-overlay";
     # Pinned to a release tag; bin/update bumps it.
-    aspire.url = "github:microsoft/aspire/v17.0.0";
+    aspire.url = "github:microsoft/aspire/v17.0.1";
     aspire.inputs.nixpkgs.follows = "nixpkgs";
     nvm.url = "github:nvm-sh/nvm";
     nvm.flake = false;
     # Pinned to a release tag; bin/update bumps it. Tracking master rebuilt omp from source on every update.
-    omp.url = "github:can1357/oh-my-pi/v19.2.1";
+    omp.url = "github:can1357/oh-my-pi/v19.4.11";
     # Pinned to a release tag; bin/update bumps it. nixpkgs lags upstream on new model support.
     llama-cpp.url = "github:ggml-org/llama.cpp/v1.1.1";
     llama-cpp.inputs.nixpkgs.follows = "nixpkgs-unstable";

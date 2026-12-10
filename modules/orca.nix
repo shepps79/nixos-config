@@ -1,16 +1,19 @@
 # Orca: IDE for running AI coding agents in parallel (stablyai/orca).
-# Not in nixpkgs (pkgs.orca is the GNOME screen reader); uses the upstream AppImage.
-# shortcut: pinned version, bump version + hash by hand for updates.
+# Not in nixpkgs (pkgs.orca is the GNOME screen reader); uses the upstream AppImage
+# from the `orca` flake input, which bin/update bumps to the newest release.
+{ inputs, ... }:
+
 {
   flake.nixosModules.orca =
     { pkgs, ... }:
     let
       pname = "orca-ide";
-      version = "1.4.304";
-      src = pkgs.fetchurl {
-        url = "https://github.com/stablyai/orca/releases/download/v${version}/orca-linux.AppImage";
-        hash = "sha256-xHAPk1TyJv5B9hAOQtoo+aHRVOred0PLsVGmQcBLVyw=";
-      };
+      # The file input carries no version, so take it from the locked release URL.
+      version = builtins.head (
+        builtins.match ".*/download/v([^/]+)/.*"
+          (builtins.fromJSON (builtins.readFile ../flake.lock)).nodes.orca.locked.url
+      );
+      src = inputs.orca;
       contents = pkgs.appimageTools.extractType2 { inherit pname version src; };
     in
     {

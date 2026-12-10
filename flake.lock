@@ -405,6 +405,18 @@
         "type": "github"
       }
     },
+    "orca": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-zfjustESwp8u302bd7mnSroHSsVO/FDarBlPu2ql/YE=",
+        "type": "file",
+        "url": "https://github.com/stablyai/orca/releases/download/v1.4.304/orca-linux.AppImage"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/stablyai/orca/releases/download/v1.4.304/orca-linux.AppImage"
+      }
+    },
     "root": {
       "inputs": {
         "aspire": "aspire",
@@ -417,6 +429,7 @@
         "nixpkgs-unstable": "nixpkgs-unstable",
         "nvm": "nvm",
         "omp": "omp",
+        "orca": "orca",
         "rust-overlay": "rust-overlay_2"
       }
     },

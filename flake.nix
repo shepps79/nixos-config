@@ -22,6 +22,9 @@
     # Pinned to a release tag; bin/update bumps it. nixpkgs lags upstream on new model support.
     llama-cpp.url = "github:ggml-org/llama.cpp/v1.1.1";
     llama-cpp.inputs.nixpkgs.follows = "nixpkgs-unstable";
+    # Pinned to a release tag; bin/update bumps it. Not in nixpkgs, so the upstream AppImage.
+    orca.url = "file+https://github.com/stablyai/orca/releases/download/v1.4.304/orca-linux.AppImage";
+    orca.flake = false;
     rust-overlay.url = "github:oxalica/rust-overlay";
     rust-overlay.inputs.nixpkgs.follows = "nixpkgs";
   };
